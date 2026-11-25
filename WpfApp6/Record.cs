@@ -1,4 +1,4 @@
-﻿namespace _2026_WpfApp5
+﻿namespace WpfApp6
 {
     internal class Record
     {

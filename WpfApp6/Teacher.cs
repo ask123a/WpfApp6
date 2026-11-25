@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace _2026_WpfApp5
+namespace WpfApp6
 {
     internal class Teacher
     {
